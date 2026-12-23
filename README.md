@@ -64,6 +64,24 @@ How it works:
 
 No manual data entry is required for each approved submission.
 
+⭐ Ratings & Reviews
+
+STD App Store includes a Firebase-powered rating and review system that allows users to share their feedback on listed applications.
+
+Features
+
+- ⭐ Star Ratings – Users can rate applications from 1 to 5 stars.
+- 📝 User Reviews – Users can write and submit reviews about their experience.
+- 📊 Average Rating – Displays the overall rating based on submitted reviews.
+- 📈 Rating Distribution – Shows the distribution of ratings from 1 to 5 stars.
+- 👤 Reviewer Information – Displays reviewer names alongside their feedback.
+- 🔍 Review Moderation – Submitted reviews go through an approval process before appearing publicly.
+- 🔄 Firebase Integration – Firebase handles the ratings and review data.
+
+Community Feedback
+
+Ratings and reviews help users evaluate applications based on feedback from other community members, making it easier to discover useful and reliable apps.
+
 🏷️ Community-Driven Platform
 
 STD App Store is built around community contributions.
