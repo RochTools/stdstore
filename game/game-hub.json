@@ -1,0 +1,51 @@
+{
+  "name": "game hub",
+  "icon": "https://rochtools.github.io/game-hub/icon-512.png",
+  "path": "https://rochtools.github.io/game-hub/",
+  "developer": "steptudeen",
+  "tagline": "Play, Explore & Discover More Games.",
+  "version": "1.0.108",
+  "size": "Web App",
+  "updated": "Dec 2026",
+  "website": "https://rochtools.github.io/game-hub/",
+  "license": "Other open source license (name it in the full description)",
+  "compatibility": "Web App (Android, Desktop, iOS)",
+  "tags": [
+    "games",
+    "web-games",
+    "game-hub",
+    "browser-games",
+    "gaming"
+  ],
+  "features": [
+    {
+      "title": "Game Collection",
+      "sub": "Multiple games in one place"
+    },
+    {
+      "title": "Browser Gaming",
+      "sub": "Play games directly on the web"
+    },
+    {
+      "title": "Mobile Friendly",
+      "sub": "Enjoy games on mobile devices"
+    },
+    {
+      "title": "Easy Navigation",
+      "sub": "Explore games with ease"
+    }
+  ],
+  "short": "Game Hub is a collection of browser-based games, bringing multiple gaming experiences together in one convenient platform.",
+  "description": "Game Hub is a web-based gaming platform developed by RochTools. It brings multiple browser-based games together in one place, allowing users to explore and enjoy different gaming experiences through a single interface.",
+  "keywords": [
+    "game hub",
+    "online games",
+    "browser games",
+    "web games",
+    "RochTools"
+  ],
+  "verified": true,
+  "featured": true,
+  "source": "https://github.com/RochTools/game-hub",
+  "reviewedCommit": "854cc5a"
+}
